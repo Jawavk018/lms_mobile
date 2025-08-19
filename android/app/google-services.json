@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "664493179873",
+    "project_id": "ascend-a6a4c",
+    "storage_bucket": "ascend-a6a4c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:664493179873:android:b20984af3a1967fd0948a0",
+        "android_client_info": {
+          "package_name": "com.accolade.ascend"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChJiuRadZdxtdjb_JIjKF3aY4o-qz3i0I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
